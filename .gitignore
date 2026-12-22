@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and media (review before intentionally sharing any sample)
+data/
+dataset/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.avi
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.h5
+*.pb
+checkpoints/
+weights/
+models/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets/
+*credentials*
+*secret*
+
+# Logs and local outputs
+*.log
+logs/
+outputs/
+runs/
+artifacts/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
